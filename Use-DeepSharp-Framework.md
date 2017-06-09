@@ -6,11 +6,11 @@ The Neuron class is the base class for every action in DeepSharp framework, is a
 
 Example
 
-`public class LovooNeuralNetwork:Neuron 
-`{
-`// ... 
-`} 
+`public class LovooNeuralNetwork:Neuron` 
+`{`
+// ... 
+} 
 
-`// ...
+// ...
 
-`var lovoo = new LovooNeuralNetwork( ... );
+var lovoo = new LovooNeuralNetwork( ... );
